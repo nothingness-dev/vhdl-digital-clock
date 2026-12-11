@@ -13,6 +13,7 @@ $ghdlExecutable = (Get-Command $Ghdl -CommandType Application | Select-Object -F
 $plan = @(
     [pscustomobject] @{ Name = 'Timekeeping'; Units = @('clock_types', 'second_tick', 'timekeeper'); Benches = @('tb_timekeeper') }
     [pscustomobject] @{ Name = 'Display'; Units = @('clock_display'); Benches = @('tb_clock_display') }
+    [pscustomobject] @{ Name = 'Timers'; Units = @('interval_timers'); Benches = @('tb_interval_timers') }
 )
 
 if ($PSBoundParameters.ContainsKey('Stage')) {
