@@ -14,6 +14,7 @@ $plan = @(
     [pscustomobject] @{ Name = 'Timekeeping'; Units = @('clock_types', 'second_tick', 'timekeeper'); Benches = @('tb_timekeeper') }
     [pscustomobject] @{ Name = 'Display'; Units = @('clock_display'); Benches = @('tb_clock_display') }
     [pscustomobject] @{ Name = 'Timers'; Units = @('interval_timers'); Benches = @('tb_interval_timers') }
+    [pscustomobject] @{ Name = 'Daily alarm'; Units = @('daily_alarm'); Benches = @('tb_daily_alarm') }
 )
 
 if ($PSBoundParameters.ContainsKey('Stage')) {
